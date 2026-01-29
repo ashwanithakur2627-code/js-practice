@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result</title>
+</head>
+<body>
+
+<h2>Check Student Result</h2>
+
+<form onsubmit="return showResult()">
+    <label>Enter Name:</label>
+    <input type="text" id="name">
+    <br><br>
+
+    <label>Enter Roll No:</label>
+    <input type="number" id="roll">
+    <br><br>
+
+    <button type="submit">Check Result</button>
+</form>
+
+<p id="output"></p>
+
+<script>
+function showResult() {
+    let name = document.getElementById("name").value.trim().toLowerCase();
+    let roll = document.getElementById("roll").value.trim();
+
+    // create ONE key for switch
+    let key = roll !== "" ? roll : name;
+    let result;
+
+    switch (key) {
+        case "1":
+        case "sahil":
+            result = "Sahil is PASS";
+            break;
+
+        case "2":
+        case "shubham":
+            result = "Shubham is FAIL";
+            break;
+
+        case "3":
+        case "abhi":
+            result = "Abhi is PASS";
+            break;
+
+        case "4":
+        case "sandhu":
+            result = "Sandhu is FAIL";
+            break;
+
+        default:
+            result = "Student not found";
+    }
+
+    document.getElementById("output").innerText = result;
+    return false;
+}
+</script>
+
+</body>
+</html>

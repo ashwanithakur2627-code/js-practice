@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+  font-family: Arial, sans-serif;
+}
+.menu a{
+    text-decoration: none;
+}
+/* Menu default (desktop) */
+.menu {
+  display: flex;
+  gap: 20px;
+ 
+}
+
+/* Hide button on large screens */
+.menu-btn {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* 🔹 Small screens */
+@media (max-width: 768px) {
+
+  /* Show toggle button */
+  .menu-btn {
+    display: block;
+  }
+
+  /* Hide menu by default */
+  .menu {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    margin-top: 10px;
+    width: 100px;
+  }
+
+  /* Show menu when active */
+  .menu.active {
+    display: flex;
+  }
+
+  .menu a {
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+  }
+
+  .menu a:hover {
+    background: #555;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="menu" class="menu">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+</nav>
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+</body>
+</html>

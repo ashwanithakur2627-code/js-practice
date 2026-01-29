@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .card{
+      text-align: center;
+      background-color: rgb(21, 126, 231); 
+      color: white;
+      width: 400px;
+      margin: auto;
+      padding: 30px 0px;
+      border-radius: 10px;
+      box-shadow: 10px 10px 10px brown;
+    }
+    #ctn{
+      width: 100px;
+      border-radius: 10px;
+      background-color: brown;
+      color: white
+    }
+    #data{
+      margin: auto;
+      padding: 30px 0px;
+    }
+    img{
+      width:100px ;
+      border-radius: 10px;
+    }
+    </style>
+</head>
+
+<body>
+    <!-- <button id="btn" onclick="showUser()"> click</button>
+    <p id="data"></p> -->
+    
+<div class="card">
+  
+ <button id="ctn" onclick="showProduct()">Show Product</button>
+  <p id="data"></p>
+  <div id="demo"></div>
+  <div id="dtn"></div>
+</div>
+    <script>
+
+        // function showUser() {
+        //     const User = {
+        //         FirstName: "Ashwani",
+        //         LastName: "Thakur",
+        //         Age: 18,
+        //     };
+        //     document.getElementById("data").innerHTML = User.FirstName + " is " + User.Age + " years old.";
+        // }
+    
+
+
+
+
+
+
+let product = {
+  name: "vivo",
+  price: 50000,
+  image: "image.png",
+  model:"2025",
+};
+
+function showProduct() {
+  document.getElementById("data").innerHTML =  " <img src=' " + product.image + "' width='150'>";
+  document.getElementById("demo").innerHTML=  " Phone: " + product.name;
+  document.getElementById("dtn").innerHTML=" Prize: " + product.price;
+}
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- practice object -->
+     <button id="btn"  onclick="showMyself()">click1</button>
+    <p id="data"></p>
+    <p id="demo"></p>
+    <button id="ctn">hello world</button>
+    <p class="main">hello world</p>
+</body>
+
+<script>
+    function showMyself() {
+        const person={
+            FirstName:"Tanish ",
+            LastName:"Walia",
+            Age:"22",
+        };
+        document.getElementById("data").innerHTML=person.FirstName + person.LastName + " is "  + person.Age + "years old " ;
+    }
+document.getElementById("ctn").style.backgroundColor = "yellow";
+
+</script>
+</html>

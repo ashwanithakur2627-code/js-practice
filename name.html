@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Show Names</title>
+ <style>
+    body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 40px;
+}
+h2{
+    color: #d61818;
+    text-shadow: 4px 5px 4px orange;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: orange;
+  box-shadow: 6px 6px  rgb(232, 16, 52);
+  color: white;
+  border-radius: 20px;
+   position:relative;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+ 
+}
+
+li {
+  background: #d61818;
+  box-shadow: 5px 5px  yellow;
+  margin: 5px auto;
+  padding: 8px;
+  width: 200px;
+  border-radius: 5px;
+  color: white;
+  animation: myAnimation;
+  animation-duration: 5s;
+ animation-iteration-count: infinite;
+ animation-delay: 1s;
+
+}
+@keyframes myAnimation{
+  0%{
+    background-color:red;
+  }
+  25%{
+    background-color: greenyellow;
+  }
+  75%{
+    background-color: orangered;
+  }
+  100%{
+    background-color: red;
+  }
+}
+
+ </style>
+</head>
+<body>
+
+  <h2>Click a Button to Show Names</h2>
+
+  <button onclick="showNames1()">Button 1</button>
+  <button onclick="showNames2()">Button 2</button>
+
+  <ul id="nameList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>

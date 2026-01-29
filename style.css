@@ -1,0 +1,179 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:grey;
+}
+
+.menu a{
+    text-decoration: none;
+}
+/* Menu default (desktop) */
+
+.menu {
+  display: flex;
+  justify-content:flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+ padding: 10px 20px;
+}
+
+/* Hide button on large screens */
+.menu-btn {
+  display: none;
+  font-size: 30px;
+  width: 70px;
+  cursor: pointer;
+}
+
+/* 🔹 Small screens */
+@media (max-width: 768px) {
+
+  /* Show toggle button */
+ 
+  .menu-btn {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  /* Hide menu by default */
+  .menu {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    margin-top: 10px;
+    width: 100px;
+  }
+
+  /* Show menu when active */
+  .menu.active {
+    display: flex;
+  }
+
+  .menu a {
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+  }
+
+  .menu a:hover {
+    background: #000;
+  }
+}
+.container {
+   margin: 0 auto;
+    padding: 50px 0px;
+}
+
+img {
+    width: 100%;
+}
+
+.main {
+    background-image: url(https://mllj2j8xvfl0.i.optimole.com/w:auto/h:auto/q:mauto/f:best/ig:avif/https://demosites.io/pet-shop-gb/wp-content/uploads/sites/548/2020/04/neve-pet-shop-04.jpg);
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   font-size: 30px;
+   color: white;
+}
+.child h1{
+    font-size: 50px;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 0px;
+   
+}
+.card-body i{
+    background-color: green;
+    border-radius: 50%;
+    font-size: 50px;
+    color: white;
+}
+.service{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.service-section{
+   width: 470px;
+}
+.service-section img{
+    width: 70%;
+}
+.blog-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  
+}
+.card{
+   width: 290px;
+     margin: 20px;
+     text-align: center;
+}
+.page{
+    text-align: center;
+    padding: 50px 0px;
+  
+}
+.page h3{
+    font-size: 50px;
+    font-weight: 800;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+#atn{
+    font-size: 40px;
+    margin: 50px 0px;
+    background-color:rgb(244, 206, 110) ;
+    color: white;
+   border-radius: 40px;
+}
+#atn:hover{
+    background-color: rgb(232, 202, 36);
+    color: white;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: blueviolet;
+    color: white;
+    padding: 10px 0px;
+}
+@media(max-width:576px){
+    .service-section{
+     justify-content: center;
+     width: 300px;
+    }
+    #atn{
+        font-size: 25px;
+    }
+
+}
+@media(max-width:992px){
+    .service-section{
+        padding: 40px 0px;
+    }
+
+}
